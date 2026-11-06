@@ -1,0 +1,10 @@
+# The evaluation recorded torch 2.8.0 and numpy 2.0.2. Other packages were not pinned.
+torch==2.8.0
+numpy==2.0.2
+torchvision
+nibabel
+scipy
+scikit-learn
+scikit-image
+pandas
+matplotlib

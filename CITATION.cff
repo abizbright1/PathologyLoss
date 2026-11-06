@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Does a Tumour-Weighted Training Loss Help Denoised Brain MRI Keep the Enhancing Tumour? A Controlled Test of PathologyLoss"
+type: software
+authors:
+  - family-names: Abika
+    given-names: Osinachi Bright
+    affiliation: Louisiana Tech University
+license: MIT
+repository-code: "https://github.com/abizbright1/PathologyLoss"

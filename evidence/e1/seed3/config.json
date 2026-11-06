@@ -1,0 +1,58 @@
+{
+  "evaluation_date": "2026-11-04",
+  "description": "E1 seed 3: deterministic replay of saved models, no retraining",
+  "run_dir": "results/e1/seed3",
+  "dataset_dir": "<BRATS_DIR>",
+  "subjects": [
+    "BraTS2021_00002",
+    "BraTS2021_00014",
+    "BraTS2021_00016",
+    "BraTS2021_00021",
+    "BraTS2021_00056",
+    "BraTS2021_00061",
+    "BraTS2021_00062",
+    "BraTS2021_00066",
+    "BraTS2021_00071",
+    "BraTS2021_00074",
+    "BraTS2021_00085",
+    "BraTS2021_00087",
+    "BraTS2021_00099",
+    "BraTS2021_00104",
+    "BraTS2021_00106",
+    "BraTS2021_00107",
+    "BraTS2021_00110",
+    "BraTS2021_00112",
+    "BraTS2021_00128",
+    "BraTS2021_00130"
+  ],
+  "n_slices": 1206,
+  "spatial_shape": [
+    96,
+    96
+  ],
+  "noise_sigma": 0.08,
+  "noise_seed_policy": "sha256(subject:slice_idx:20261101), first8 bytes little endian",
+  "augmentation": "none; no flips or intensity jitter",
+  "normalization": "same volume zscore then minmax as source loader",
+  "preselection": "full axial segmentation label sum >= .005*slice pixel count",
+  "label_mapping": "clip original labels0..4 to0..3",
+  "scope": "only retained96x96 centre crops, not complete patient volumes",
+  "device": "cpu",
+  "threads": 4,
+  "torch": "2.8.0",
+  "numpy": "2.0.2",
+  "checkpoint_sha256": {
+    "L1": "65a6201cb96921f16dc381998d917797d2f9e657d125b469a7fee4e2d65ed84b",
+    "MatchedBase": "9d464bc64060026475096fbfac2cd01ce7fcd5be7eb44124e00068c121f5f697",
+    "PathologyLoss": "86f29c27ae42e32d399b8e639c1b276b4171061282214e2935071dde8d801ee3"
+  },
+  "segmentor_sha256": "8873d6cbb2edc8eeb99d2370b4b6c296e98df9af47f6c656bc02ce37886765c8",
+  "source_sha256": {
+    "pp_mae/option_baselines.py": "e37a34ca65a9a7cb5cc70ea10d22e1707f07491c0c53ce55e5bd3a469b91edaa",
+    "pp_mae/segmentor.py": "974c3a5ee5ae1b2e1cba6ad8e828cdbadc0f6e98d89997112a9b3b6ee7eb28ff",
+    "pp_mae/brats_loader.py": "2660bed53a7274f5c36876b11d3268cb98b6a96b7d8c9285b01fab9dcce581e9",
+    "pp_mae/comparison_losses.py": "1bb200270e174455a4d6bbd559e07e107df991effab3d0f71f7a70a38cfeedaa",
+    "pp_mae/losses.py": "d709cc6a2cf8ba39da9e816d2a18b04ec4164307415b94e5f12f3e35007aec6f"
+  },
+  "script_sha256": "7e722e8fe4939907cd1e327c206ea447ffd368219a7c8d42290ea4a6ffb318ff"
+}

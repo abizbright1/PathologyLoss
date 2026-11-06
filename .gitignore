@@ -1,0 +1,16 @@
+# Never commit data, models or generated outputs
+*.nii
+*.nii.gz
+*.npz
+*.pt
+*.pth
+*.ckpt
+results/
+evidence/e1/seed*/per_slice_metrics.csv
+evidence/e1/seed*/*.npz
+evidence/e3/e3_per_slice.csv.gz
+evidence/mechanism/*per_slice*.csv.gz
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
